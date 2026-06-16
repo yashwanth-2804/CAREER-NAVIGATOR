@@ -1,0 +1,66 @@
+[
+  {
+    "career_id": 1,
+    "career_name": "Data Scientist",
+    "domain": "Data Science",
+    "skills_required": ["Python", "SQL", "Machine Learning", "Data Analysis"],
+    "interests_required": ["AI", "Statistics", "Math", "Research"],
+    "recommended_courses": ["Python for Data Analysis", "Machine Learning Basics", "Statistics for Data Science"]
+  },
+  {
+    "career_id": 2,
+    "career_name": "Software Engineer",
+    "domain": "Software Engineering",
+    "skills_required": ["Java", "C++", "OOP", "Algorithms"],
+    "interests_required": ["Software Development", "Backend Systems", "Problem Solving"],
+    "recommended_courses": ["Data Structures & Algorithms", "System Design Basics"]
+  },
+  {
+    "career_id": 3,
+    "career_name": "Frontend Developer",
+    "domain": "Web Development",
+    "skills_required": ["HTML", "CSS", "JavaScript", "React"],
+    "interests_required": ["UI/UX", "Frontend Development", "Design"],
+    "recommended_courses": ["Advanced React", "Responsive Design", "Accessibility Basics"]
+  },
+  {
+    "career_id": 4,
+    "career_name": "UI/UX Designer",
+    "domain": "UI/UX Design",
+    "skills_required": ["Figma", "Photoshop", "UI Design"],
+    "interests_required": ["Creativity", "User Experience", "Design Thinking"],
+    "recommended_courses": ["Prototyping Basics", "User Research", "Design Thinking"]
+  },
+  {
+    "career_id": 5,
+    "career_name": "Cloud Engineer",
+    "domain": "Cloud & DevOps",
+    "skills_required": ["AWS", "Docker", "Kubernetes"],
+    "interests_required": ["Cloud Computing", "DevOps"],
+    "recommended_courses": ["Cloud Architecture", "CI/CD Pipelines", "Kubernetes Basics"]
+  },
+  {
+    "career_id": 6,
+    "career_name": "ML Engineer",
+    "domain": "AI/ML",
+    "skills_required": ["Python", "Machine Learning", "TensorFlow", "PyTorch"],
+    "interests_required": ["AI", "Deep Learning", "Research"],
+    "recommended_courses": ["Deep Learning Specialization", "Model Deployment", "NLP with Transformers"]
+  },
+  {
+    "career_id": 7,
+    "career_name": "Android Developer",
+    "domain": "Mobile Development",
+    "skills_required": ["Android", "Kotlin", "Java"],
+    "interests_required": ["App Design", "Mobile Development"],
+    "recommended_courses": ["Advanced Android", "Kotlin Coroutines", "UI for Mobile"]
+  },
+  {
+    "career_id": 8,
+    "career_name": "Backend Engineer",
+    "domain": "Backend/Systems",
+    "skills_required": ["C++", "Go", "Systems Programming"],
+    "interests_required": ["Performance Optimization", "Backend Development"],
+    "recommended_courses": ["Advanced C++", "System Design", "Concurrency"]
+  }
+]
